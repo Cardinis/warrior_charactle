@@ -1,0 +1,14 @@
+[
+    {
+        "id": "1",
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "This character had two daughters.",
+        "hint_three": "This character has only killed one living cat.",
+        "hint_four": "This character was close to Graystripe.",
+        "hint_five": "This character was made a leader of a clan.",
+        "final_hint": "This character is described as having orange fur and green eyes."
+    },
+    {
+        "id": "2"
+    }
+]
