@@ -2,7 +2,7 @@
     --color-primary: #db9b34;
     --color-primary-hover: #c88e2e;
     --color-secondary: #f5f5f5;
-    --color-header: #af330a; 
+    --color-header: #461a0c;
 
 
     --color-ref: #F8EEF0;
@@ -13,7 +13,7 @@ h1{
 }
 
 #container {
- max-width: 90%;
+  width: fit-content;
  margin: 0 auto;
 }
 
@@ -57,4 +57,5 @@ h1{
 	align-items: center;
 	display: inline-flex;
 }
+
 
