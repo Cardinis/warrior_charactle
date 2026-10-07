@@ -9,6 +9,12 @@
         "final_hint": "This character is described as having orange fur and green eyes."
     },
     {
-        "id": "2"
-    }
+        "id": "2",
+        "hint_one": "This character was a close relative to six protagonists.",
+        "hint_two": "This character had two daughters.",
+        "hint_three": "This character was a warrior under Bluestar, Firestar and Bramblestar's leadership.",
+        "hint_four": "This characters died in A Vision of Shadows.",
+        "hint_five": "This character was the mate of a Thunderclan leader.",
+        "final_hint": "This character is described as having pale ginger fur and green eyes."
+    },
 ]
