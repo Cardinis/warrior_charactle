@@ -17,4 +17,85 @@
         "hint_five": "This character was the mate of a Thunderclan leader.",
         "final_hint": "This character is described as having pale ginger fur and green eyes."
     },
+    {
+        "id": "3",
+        "hint_one": "This character lived from The Prophecy Begins until Omen of the Stars.",
+        "hint_two": "This character was an apprentice during Into the Wild.",
+        "hint_three": "This character died in a Super Edition.",
+        "hint_four": "This character had seven children.",
+        "hint_five": "This character mentored a protagonist.",
+        "final_hint": "This character is described as having brown tabby fur and amber eyes."
+    },
+    {
+        "id": "4",
+        "hint_one": "This character was a Thunderclan queen.",
+        "hint_two": "This character had seven children.",
+        "hint_three": "This character was killed in the Great Battle.",
+        "hint_four": "This character had a brother and a foster brother.",
+        "hint_five": "This character's mother was killed by Tigerstar.",
+        "final_hint": "This character is described as having grey, spotted fur."
+    },
+    {
+        "id": "5",
+        "hint_one": "This character first appear in Into the Wild.",
+        "hint_two": "This character had one litter of kits.",
+        "hint_three": "This character mentored a protagonist.",
+        "hint_four": "This character was a leader of a clan.",
+        "hint_five": "This character has their own Super Edition.",
+        "final_hint": "This character has blue fur."
+    },
+    {
+        "id": "6",
+        "hint_one": "This character was a Thunderclan and Shadowclan warrior.",
+        "hint_two": "This character had two mates.",
+        "hint_three": "This character directly killed four cats.",
+        "hint_four": "This character was an antagonist.",
+        "hint_five": "This character died in The Darkest Hour.",
+        "final_hint": "This character combined two clans in The Prophecy Begins."
+    },
+    {
+        "id": "7",
+        "hint_one": "This character is named after a Shadowclan leader.",
+        "hint_two": "This character is the son of a leader.",
+        "hint_three": "This character has a supr edition.",
+        "hint_four": "This character had a cross-clan relationship.",
+        "hint_five": "This character is alive as of Guiding Light.",
+        "final_hint": "This character's father retired out of his leadership."
+    },
+    {
+        "id": "8",
+        "hint_one": "This character first appeared as a kit in The Prophecy Begins.",
+        "hint_two": "This character was killed twice.",
+        "hint_three": "This character was an antagonist in two arcs.",
+        "hint_four": "This character went to Starclan after their death.",
+        "hint_five": "This character was drowned by a protagonist.",
+        "final_hint": "This character tried to destroy all clans."
+    },
+    {
+        "id": "9",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "10",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "11",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    }
 ]
