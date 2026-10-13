@@ -1,10 +1,12 @@
 :root {
-  --color-primary: #db9b34;
-  --color-primary-hover: #c88e2e;
+  --color-primary: #c49a6c;
+  --color-primary-hover: #d8ac7c;
   --color-base: #ebe3e3;
   --color-header: #482f28;
 
   --clue-text: #484645;
+  --submit-text: rgba(72, 70, 69, 0.4);
+
   --clue-bg: #ddd5d5;
   --guess-box:#956c5a;
   --clue-border: rgba(72, 47, 40, 0.35);
@@ -69,15 +71,66 @@ h1{
   box-sizing: border-box;
 }
 
-.guess-box{
-  background-color:var(--guess-box);
+.submit_container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;   /* button and input share the same top edge */
+  gap: 1rem;
+  width: 100%;
+}
+
+.submit_form {
+  width: 80%;
+  box-sizing: border-box;
+  background-color: var(--clue-bg);
+  border: 1px solid var(--clue-border);
   border-radius: 12px;
+  padding: 0.75rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--submit-text);
+  margin: 1rem 0;            /* gives the 1rem gap above the row, on top of the box's .5rem gap */
+  min-height: 3rem;
+}
+
+.submit_form::placeholder {
+  color: #a39d9d;
+  font-weight: 500;
+}
+
+.submit_button {
+  width: 15%;
+  box-sizing: border-box;
+  background-color: var(--color-primary);
+  border: 1px solid var(--clue-border);
+  border-radius: 12px;
+  padding: 0.75rem;
+  font-weight: 400;
+  font-size: 1.1rem;
+  color: var(--color-header);
+  margin: 1rem 0 0;
+  min-height: 4rem;          /* taller than the input, as in your screenshot */
+  display: flex;
+  align-items: center;
   justify-content: center;
-  min-height: 12px;
-  width: 100%
-  max-width: 40em;
+  cursor: pointer;
+}
+
+.submit_button:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.guess-box{
+  background-color: var(--guess-box);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 40rem;
+  display: flex;
   flex-direction: column;
   align-items: center;
+  gap: .5rem;              /* space between guesses only */
+  padding: 1rem;        /* space between the box edge and the guesses */
+  box-sizing: border-box;
   border: 2px solid var(--clue-border);
 }
 
@@ -86,14 +139,12 @@ h1{
   border: 1px solid var(--clue-border);
   border-radius: 12px;
   padding: 0.75rem;
-  width: 90%;
+  width: 100%;
   font-weight: 600;
   font-size: 1.1rem;
   color: var(--clue-text);
-  margin: 1rem 0;
   min-height: 3rem;
   display: flex;
-  align-items: center;
   justify-content: center;
 }
 
