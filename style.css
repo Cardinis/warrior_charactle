@@ -90,7 +90,7 @@ h1{
   padding: 0.75rem;
   font-weight: 600;
   font-size: 1.1rem;
-  color: var(--submit-text);
+  color: var(--clue-text);
   margin: 1rem 0;            /* gives the 1rem gap above the row, on top of the box's .5rem gap */
   min-height: 3rem;
 }
@@ -284,4 +284,48 @@ h1{
   .menu-backdrop {
     display: none !important;
   }
+}
+
+/*
+ * Autocomplete dropdown
+ */
+.autocomplete {
+  position: relative;
+  width: 80%;
+  margin: 1rem 0;
+}
+
+.submit_form {
+  width: 100%;   /* was 80% */
+  margin: 0;     /* was 1rem 0 */
+}
+
+.suggestions {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0.25rem;
+  list-style: none;
+  max-height: 14rem;
+  overflow-y: auto;
+  background-color: var(--clue-bg);
+  border: 1px solid var(--clue-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.suggestions li {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--clue-text);
+}
+
+.suggestions li:hover,
+.suggestions li.active {
+  background-color: var(--color-primary);
 }

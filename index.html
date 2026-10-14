@@ -394,9 +394,12 @@
         <p class="guess">This character was made a leader of a clan.</p>
         <p class="guess">This character is described as having orange fur and green eyes.</p>
         <div class="submit_container">
-        <input class="submit_form" type="text" autocomplete="off" placeholder="Character...">
-          <button class="submit_button" type="button" onclick="guessing()" style="opacity: 1; cursor: pointer;">Submit</button>
-    </div>
+          <div class="autocomplete">
+            <input id="character-input" class="submit_form" type="text" autocomplete="off" placeholder="Character...">
+            <ul id="suggestions" class="suggestions" hidden></ul>
+          </div>
+          <button class="submit_button" type="button" onclick="guessing()">Submit</button>
+        </div>
       </div>
     </div>
     </div>
