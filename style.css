@@ -15,6 +15,7 @@
   --color-spot:#956c5a;
 
   --footer-height: 60px;
+  --header-footer-height: 30px;
 }
 
 body{
@@ -124,7 +125,7 @@ h1{
     width: 100%;
     bottom: 0;
     left: 0;
-    height: var((--footer-height)*0.7);
+    height: var(--header-footer-height);
   }
 }
 
