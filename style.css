@@ -122,6 +122,24 @@ h1{
     letter-spacing: 0.01em;
   }
 
+  .header, .footer {
+  position: fixed;
+  left: 0;
+  width: 100%;
+  transition: transform 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+/* Class to hide the header by pushing it upward */
+.scroll-down .mobile-header {
+  transform: translateY(-100%);
+}
+
+/* Class to hide the footer by pushing it downward */
+.scroll-down .mobile-footer {
+  transform: translateY(100%);
+}
+
 
   .footer {
     display: flex;
@@ -212,6 +230,7 @@ h1{
   display: flex;
   flex-direction: column;
   align-items: center;
+
   gap: .5rem;              /* space between guesses only */
   padding: 1rem;        /* space between the box edge and the guesses */
   box-sizing: border-box;
