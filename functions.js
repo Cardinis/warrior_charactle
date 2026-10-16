@@ -1,15 +1,26 @@
 document.addEventListener("DOMContentLoaded", () => {
   const characters = JSON.parse(document.getElementById("characters").textContent);
-  const names = [...new Set(characters.map(c => c.name))]; // dedupe repeated names
+
+    const MenuButton = document.getElementById('mobile-menu-button');
+  const Menu = document.getElementById('mobile-menu');
+
+  const names = [...new Set(characters.map(c => c.name))];
   const input = document.getElementById("character-input");
   const list = document.getElementById("suggestions");
-  const MAX_RESULTS = 8;
   let activeIndex = -1;
+
+  //const characters = JSON.parse(document.getElementById("hints").textContent);
 
   function closeList() {
     list.hidden = true;
     list.innerHTML = "";
     activeIndex = -1;
+  }
+
+  function closeMenu() {
+    mobileMenuButton.classList.remove('active');
+    mobileMenu.classList.remove('active');
+    if (menuBackdrop) menuBackdrop.classList.remove('active');
   }
 
   function selectName(name) {
@@ -22,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const items = list.children;
     if (!items.length) return;
     if (activeIndex >= 0) items[activeIndex].classList.remove("active");
-    activeIndex = (index + items.length) % items.length; // wrap around
+    activeIndex = (index + items.length) % items.length;
     items[activeIndex].classList.add("active");
     items[activeIndex].scrollIntoView({ block: "nearest" });
   }
@@ -37,7 +48,6 @@ document.addEventListener("DOMContentLoaded", () => {
     matches.forEach(name => {
       const li = document.createElement("li");
       li.textContent = name;
-      // mousedown fires before the input loses focus, so the click isn't lost
       li.addEventListener("mousedown", e => {
         e.preventDefault();
         selectName(name);
@@ -55,7 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const contains = names.filter(
       n => !n.toLowerCase().startsWith(query) && n.toLowerCase().includes(query)
     );
-    render([...starts, ...contains].slice(0, MAX_RESULTS));
+    render([...starts, ...contains].slice(0));
   });
 
   input.addEventListener("keydown", e => {
@@ -71,3 +81,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
   input.addEventListener("blur", closeList);
 });
+
+
+
+/*
+if(Menu && MenuButton){
+  MenuButton.addEventListener('click', menu_slide() {
+    MenuButton.classList.toggle('active');
+    Menu.classList.toggle('active');
+    if(menu)
+  }
+
+}
+*/
+
