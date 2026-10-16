@@ -48,42 +48,84 @@ h1{
   flex-direction: column;
   align-items: center;
 }
+@media screen and (min-width: 769px){
+  .header {
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-header);
+    padding: 0.85rem 1rem;
+    align-items: center;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  }
 
-.header {
-  display: flex;
-  justify-content: center;
-  background-color: var(--color-header);
-  padding: 0.85rem 1rem;
-  align-items: center;
-  position: sticky;
-  width: 100%;
-  top: 0;
-  z-index: 1000;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  .heading {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--color-base);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    letter-spacing: 0.01em;
+  }
+
+
+  .footer {
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-header);
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    height: var(--footer-height);
+  }
 }
 
-.heading {
-  margin: 0;
-  font-size: 1.6rem;
-  font-weight: 600;
-  font-family: 'Playfair Display', Georgia, serif;
-  color: var(--color-base);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  letter-spacing: 0.01em;
-}
+@media screen and (max-width: 768px) {
+  .header {
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-header);
+    padding: 0.85rem 1rem;
+    align-items: center;
+    position: sticky;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+  }
 
-.footer {
-  display: flex;
-  justify-content: center;
-  background-color: var(--color-header);
-  align-items: center;
-  position: fixed;
-  width: 100%;
-  bottom: 0;
-  left: 0;
-  height: var(--footer-height);
+  .heading {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--color-base);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    letter-spacing: 0.01em;
+  }
+
+
+  .footer {
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-header);
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    height: var((--footer-height)*0.7);
+  }
 }
 
 .spacing{
