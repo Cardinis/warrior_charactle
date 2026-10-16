@@ -82,6 +82,26 @@ document.addEventListener("DOMContentLoaded", () => {
   input.addEventListener("blur", closeList);
 });
 
+let lastScrollTop = 0;
+const body = document.body;
+
+window.addEventListener('scroll', () => {
+  const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+  // Prevent negative scrolling issues on iOS bounce
+  if (currentScroll < 0) return;
+
+  if (currentScroll > lastScrollTop) {
+    // Scrolling down - hide bars
+    body.classList.add('scroll-down');
+  } else {
+    // Scrolling up - show bars
+    body.classList.remove('scroll-down');
+  }
+
+  lastScrollTop = currentScroll;
+});
+
 
 
 /*
