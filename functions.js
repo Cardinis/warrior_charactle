@@ -103,6 +103,57 @@ window.addEventListener('scroll', () => {
 });
 
 
+// MAIN GAME FUNCTION
+
+// const LAUNCH_DATE = newDate("YYYY-MM-DD") <-------- UPDATE WHEN LAUNCHING
+const LAUNCH_CHARACTER = 92;
+
+function Mulberry32(seedString) {
+    let seed = 0;
+    for (let i = 0; i < seedString.length; i++) {
+        seed = seedString.charCodeAt(i) + ((seed << 5) - seed);
+    }
+
+    let t = seed + 0x6D2B79F5;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+}
+
+async function dailyWordLoader(){
+  try{
+    const response = await fetch('characters.json');
+    const wordList = await response.json();
+    const today = new Date();
+
+    if (today === LAUNCH_DATE){
+      dailyItem = wordList[LAUNCH_CHARACTER];
+    }
+    if (wordList.length === 0) return;
+
+    const year = today.getFullYear();
+    const month = string(today.getMonth() + 1).padStart(2, '0');
+    const day = string(today.getDate().padStart(2, '0'));
+    const dailySeedString = '${year}-${month}-${day}'
+
+    const randomFloat = Mulberry32(dailySeedString);
+    const randomIndex = Math.floor(randomFloat * wordList.length);
+    const dailyItem = wordList[randomIndex];
+
+    initializeGame(dailyItem);
+  }
+  catch{
+    console.log("unexpected error in daily word list", error);
+  }
+}
+
+function initializeGame(item) {
+
+}
+
+
+loadDailyWord();
+
 
 /*
 if(Menu && MenuButton){
