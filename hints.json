@@ -82,21 +82,21 @@
     },
     {
         "id": "10",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "This character was introduced in The Prophecy Begins.",
+        "hint_three": "This character was a leader of a clan.",
+        "hint_four": "This character is named after another leader.",
+        "hint_five": "This character has a super edition.",
+        "final_hint": "This character retired from leadership."
     },
     {
         "id": "11",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character has seven leaders in their family.",
+        "hint_two": "This character was a deputy of a clan.",
+        "hint_three": "This character lived in RiverClan.",
+        "hint_four": "They tried to kill two ThunderClan leaders.",
+        "hint_five": "This character is permanently deceased.",
+        "final_hint": "This character has brown tabby fur."
     },
     {
         "id": "12",
