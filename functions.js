@@ -1,7 +1,10 @@
 document.addEventListener("DOMContentLoaded", () => {
   const characters = JSON.parse(document.getElementById("characters").textContent);
 
-    const MenuButton = document.getElementById('mobile-menu-button');
+  const hintList = []
+  const current = hints[0];
+  
+  const MenuButton = document.getElementById('mobile-menu-button');
   const Menu = document.getElementById('mobile-menu');
 
   const names = [...new Set(characters.map(c => c.name))];
