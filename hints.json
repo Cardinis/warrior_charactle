@@ -100,39 +100,39 @@
     },
     {
         "id": "12",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "This character is closely related to 5 other protagonists.",
+        "hint_three": "This character was in a forbidden relationship.",
+        "hint_four": "This cat was temporarily deranked.",
+        "hint_five": "This character was killed in a super edition.",
+        "final_hint": "They are described as being a brown tabby with white."
     },
-    {
+	    {
         "id": "13",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "They were first introduced in Power of Three.",
+        "hint_three": "This character was born in a novella.",
+        "hint_four": "They are a medicine cat.",
+        "hint_five": "This character has powers.",
+        "final_hint": "They are described as being a grey tabby."
     },
-    {
+	    {
         "id": "14",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character was part of a prophecy.",
+        "hint_two": "They were introduced in The Prophecy Begins.",
+        "hint_three": "This character was temporarily held captive.",
+        "hint_four": "This character has their own manga.",
+        "hint_five": "They are described as having gray tabby fur.",
+        "final_hint": "This cat died from falling."
     },
-    {
+	    {
         "id": "15",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character was part of a prophecy.",
+        "hint_two": "They requested their own suffix.",
+        "hint_three": "This cat had two mates.",
+        "hint_four": "This character has their own Super Edition.",
+        "hint_five": "This character had four children.",
+        "final_hint": "This character is a deputy."
     },
     {
         "id": "16",
