@@ -136,30 +136,30 @@
     },
     {
         "id": "16",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "They were named by their aunt.",
+        "hint_three": "They started training as a medicine cat.",
+        "hint_four": "They have killed one cat.",
+        "hint_five": "This character never took a mate.",
+        "final_hint": "They are described as having black fur and green eyes."
     },
     {
         "id": "17",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character first appeared in Into The Wild.",
+        "hint_two": "This character did not choose their clan role.",
+        "hint_three": "They were killed during The New Prophecy.",
+        "hint_four": "This character was three littermates.",
+        "hint_five": "They do not look similar to their family members.",
+        "final_hint": "They were killed by a badger."
     },
     {
         "id": "18",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character first appeared in Power of Three.",
+        "hint_two": "This character is a mate to a protagonist.",
+        "hint_three": "They have five children.",
+        "hint_four": "They mentored a protagonist.",
+        "hint_five": "This character has gray fur.",
+        "final_hint": "This character is the reincarnation of another character."
     },
     {
         "id": "19",
