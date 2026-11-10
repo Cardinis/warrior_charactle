@@ -163,70 +163,70 @@
     },
     {
         "id": "19",
-        "hint_one": "",
-        "hint_two": "",
+        "hint_one": "This character is a protagonist.",
+        "hint_two": "They started training as a medicine cat apprentice",
         "hint_three": "",
         "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_five": "They have orange and black fur.",
+        "final_hint": "They are described as having a split face."
     },
     {
         "id": "20",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character is related to a protagonist.",
+        "hint_two": "This character had one child.",
+        "hint_three": "They were mates with a villain.",
+        "hint_four": "They are described as having white fur.",
+        "hint_five": "This character only appeared in a super edition.",
+        "final_hint": "This character was killed by a car."
     },
     {
         "id": "21",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character was in a forbidden relationship.",
+        "hint_two": "They had three children.",
+        "hint_three": "This character is an antagonist.",
+        "hint_four": "They have their own novella.",
+        "hint_five": "This character is described as being a tortoishell.",
+        "final_hint": "They killed 2 cats directly and 1 indirectly."
     },
     {
         "id": "22",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character had gray and white fur.",
+        "hint_two": "This character had one child",
+        "hint_three": "This character mentored a villain.",
+        "hint_four": "This character resides in the Dark Forest.",
+        "hint_five": "They only appeared alive in a super edition.",
+        "final_hint": "This character had an unhealthy relationship with an apprentice."
     },
     {
         "id": "23",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character had gray fur.",
+        "hint_two": "They were killed by a ShadowClan cat.",
+        "hint_three": "This character was half-clan.",
+        "hint_four": "They are related to three clan leaders.",
+        "hint_five": "This character changed clans.",
+        "final_hint": "This character was killed while protecting others."
     },
     {
         "id": "24",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character had gray fur.",
+        "hint_two": "They were born in a super ediiton.",
+        "hint_three": "This character was half-clan.",
+        "hint_four": "They were a leader of a clan.",
+        "hint_five": "This character changed clans.",
+        "final_hint": "They died in ???"
     },
     {
         "id": "25",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
+        "hint_one": "This character had brown and white fur.",
+        "hint_two": "They were a character in Dawn of the Clans.",
+        "hint_three": "They were the child of a medicine cat. ????",
         "hint_four": "",
         "hint_five": "",
         "final_hint": ""
     },
     {
         "id": "26",
-        "hint_one": "",
+        "hint_one": "This character had gray fur and yellow eyes.",
         "hint_two": "",
         "hint_three": "",
         "hint_four": "",
@@ -298,6 +298,1230 @@
     },
     {
         "id": "34",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "35",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "36",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "37",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "38",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "39",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "40",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "41",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "42",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "43",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "44",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "45",
+        "hint_one": "This character is a foster brother to a protagonist.",
+        "hint_two": "This character was an apprentice during The Broken Code.",
+        "hint_three": "This character has two children.",
+        "hint_four": "This character has WindClan and Kittypet blood.",
+        "hint_five": "This character is from ThunderClan.",
+        "final_hint": "This character is described as a golden tabby with white splotches."
+    },
+	{
+        "id": "46",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "47",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "48",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "49",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "50",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "51",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "52",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "53",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "54",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "55",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "56",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "57",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "58",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "59",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "60",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "61",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "62",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "63",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "64",
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "This character was born in ShadowClan.",
+        "hint_three": "This character has two children.",
+        "hint_four": "This character currently lives in ThunderClan.",
+        "hint_five": "Shrew is this character's favorite food.",
+        "final_hint": "This cat is described as a brown tabby with white patches."
+    },
+	{
+        "id": "65",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "66",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "67",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "68",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "69",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "70",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "71",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "72",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "73",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "74",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+	{
+        "id": "75",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "76",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "77",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "78",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "79",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "80",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "81",
+        "hint_one": "This character has a novella.",
+        "hint_two": "This character has blue eyes.",
+        "hint_three": "This character is the child of a protagonist.",
+        "hint_four": "This character has a kit named after their mate.",
+        "hint_five": "This character led a rebellion.",
+        "final_hint": "This character is described as having speckled gray-and-white fur."
+    },
+    {
+        "id": "82",
+        "hint_one": "This character was born during A Vision of Shadows.",
+        "hint_two": "This cat has the same mentor as a protagonist.",
+        "hint_three": "This character is deceased.",
+        "hint_four": "This character and their brother both have green eyes.",
+        "hint_five": "They were previously a lost ghost.",
+        "final_hint": "This character is an orange-and-white tabby."
+    },
+	{
+        "id": "83",
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "This character is described as having a broad head and shoulders.",
+        "hint_three": "This cat was in a forbidden relationship.",
+        "hint_four": "This character is currently a deputy.",
+        "hint_five": "This character has powers.",
+        "final_hint": "This character has yellow, ticked tabby fur."
+    },
+    {
+        "id": "84",
+        "hint_one": "This character is the child of a deputy.",
+        "hint_two": "This character worked with the Imposter.",
+        "hint_three": "This character was in a forbidden relationship.",
+        "hint_four": "This cat killed two spirits.",
+        "hint_five": "Their fur is described as pale gray.",
+        "final_hint": "This character is permanently deceased."
+    },
+    {
+        "id": "85",
+        "hint_one": "This character has killed one living cat.",
+        "hint_two": "This character is a medicine cat.",
+        "hint_three": "This character was temporarily exiled.",
+        "hint_four": "They previously trained as a warrior.",
+        "hint_five": "This character was temporarily a leader.",
+        "final_hint": "This cat is a colorpoint."
+    },
+    {
+        "id": "86",
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "This character has lived in two clans.",
+        "hint_three": "This character changed their prefix.",
+        "hint_four": "This character is related to Firestar.",
+        "hint_five": "This character was given their apprentice name by the imposter.",
+        "final_hint": "This character is described as having black fur."
+    },
+    {
+        "id": "87",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "88",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "89",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "90",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "91",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "92",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "93",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "94",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "95",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "96",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "97",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "98",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "99",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "100",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "101",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "102",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "103",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "104",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "105",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "106",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "107",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "108",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "109",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "110",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "111",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "112",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "113",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "114",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "115",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "116",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "117",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "118",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "119",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "120",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "121",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "122",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "123",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },  
+    {
+        "id": "124",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "125",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "126",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "127",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "128",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "129",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "130",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "131",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "132",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "133",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "134",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "135",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "136",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "137",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "138",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "139",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "140",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    }, 
+    {
+        "id": "141",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "142",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "143",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "144",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "145",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "146",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "147",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "148",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "149",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "150",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "151",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "152",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "153",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "154",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "155",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "156",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "157",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "158",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "159",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "160",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "161",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "162",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "163",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "164",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "165",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "166",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "167",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "168",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "169",
+        "hint_one": "",
+        "hint_two": "",
+        "hint_three": "",
+        "hint_four": "",
+        "hint_five": "",
+        "final_hint": ""
+    },
+    {
+        "id": "170",
         "hint_one": "",
         "hint_two": "",
         "hint_three": "",
