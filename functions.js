@@ -90,26 +90,19 @@ const body = document.body;
 
 window.addEventListener('scroll', () => {
   const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
-
-  // Prevent negative scrolling issues on iOS bounce
   if (currentScroll < 0) return;
 
   if (currentScroll > lastScrollTop) {
-    // Scrolling down - hide bars
     body.classList.add('scroll-down');
-  } else {
-    // Scrolling up - show bars
+  } 
+  else {
     body.classList.remove('scroll-down');
   }
 
   lastScrollTop = currentScroll;
 });
 
-
-// MAIN GAME FUNCTION
-
 // const LAUNCH_DATE = newDate("YYYY-MM-DD") <-------- UPDATE WHEN LAUNCHING
-const LAUNCH_CHARACTER = 92;
 
 function Mulberry32(seedString) {
     let seed = 0;
@@ -123,15 +116,12 @@ function Mulberry32(seedString) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
 
-async function dailyWordLoader(){
+async function dailyCharacterLoader(){
   try{
     const response = await fetch('characters.json');
     const wordList = await response.json();
     const today = new Date();
-
-    if (today === LAUNCH_DATE){
-      dailyItem = wordList[LAUNCH_CHARACTER];
-    }
+    
     if (wordList.length === 0) return;
 
     const year = today.getFullYear();
@@ -151,10 +141,21 @@ async function dailyWordLoader(){
 }
 
 function initializeGame(item) {
-
+  
 }
 
-
+function submission(characterInput){
+  if characterInput === dailyItem{
+    winFunction();
+  }
+  else{
+    if hintsActive === 6{
+      loseFunction();
+    }
+    else{
+      continue
+    }
+}
 loadDailyWord();
 
 
