@@ -213,31 +213,31 @@
         "hint_three": "This character was half-clan.",
         "hint_four": "They were a leader of a clan.",
         "hint_five": "This character changed clans.",
-        "final_hint": "They died in ???"
+        "final_hint": "They died in A Starless Clan"
     },
     {
         "id": "25",
-        "hint_one": "This character had brown and white fur.",
+        "hint_one": "This character had brown fur.",
         "hint_two": "They were a character in Dawn of the Clans.",
-        "hint_three": "They were the child of a medicine cat. ????",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_three": "They had an adopted sibling.",
+        "hint_four": "This character was a medicine cat.",
+        "hint_five": "They were not born in the mountains.",
+        "final_hint": "This character was mentored by Micah."
     },
     {
         "id": "26",
         "hint_one": "This character had gray fur and yellow eyes.",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_two": "This cat had two mates.",
+        "hint_three": "This character was in a forbidden relationship.",
+        "hint_four": "They were a deputy of a clan for a short time.",
+        "hint_five": "One of their children left the clans.",
+        "final_hint": "This character was one of the first featured in the books."
     },
     {
         "id": "27",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
+        "hint_one": "This character was a protagonist.",
+        "hint_two": "They are described as having red fur.",
+        "hint_three": "They are a current medicine cat.",
         "hint_four": "",
         "hint_five": "",
         "final_hint": ""
@@ -2428,7 +2428,7 @@
         "hint_four": "",
         "hint_five": "",
         "final_hint": ""
-    }
+    },
 	    {
         "id": "271",
         "hint_one": "",
