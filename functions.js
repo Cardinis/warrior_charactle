@@ -14,8 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const HINT_KEYS = ["hint_one", "hint_two", "hint_three", "hint_four", "hint_five", "final_hint"];
   const MAX_GUESSES = HINT_KEYS.length; 
   const STORAGE_KEY = "charactle-state";
-  const LAUNCH_DATE = new Date("2027-12-19"); 
-
+  
   let dailyCharacter = null;
   let hintSet = null;
   let guesses = [];
@@ -82,6 +81,12 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   input.addEventListener("keydown", e => {
+    if (e.key === "Enter" && (list.hidden || activeIndex < 0)) {
+      e.preventDefault();
+      closeList();
+      submission();
+      return;
+    }
     if (list.hidden) return;
     if (e.key === "ArrowDown") { e.preventDefault(); setActive(activeIndex + 1); }
     else if (e.key === "ArrowUp") { e.preventDefault(); setActive(activeIndex - 1); }
@@ -129,39 +134,40 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function dailyString() {
     const d = new Date();
-    const month = String(day.getMonth() + 1).padStart(2, '0');
-    const day = String(day.getDate()).padStart(2, '0');
+    const month = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
     return `${d.getFullYear()}-${month}-${day}`;
   }
 
   async function dailyCharacterLoader(){
     try{
-      const response = await fetch('characters.json');
+      const response = await fetch('hints.json');
       const allHints = await response.json();
-      const today = new Date();
-      
       // filter characters when adding new ones
-      const playableCharacters = allHints.filter(character => character.playable);
+      const playableCharacters = allHints.filter(h => HINT_KEYS.every(k => h[k] && h[k].trim()));
+      if (playableCharacters.length === 0) {
+        setMessage("No hints available yet.", "error");
+        return;
+      }
       const index = Math.floor(Mulberry32(dailyString()) * playableCharacters.length);
 
       hintSet = playableCharacters[index];
-      answer = characters.find(c => c.id === String(hintSet.id));
+      dailyCharacter = characters.find(c => c.id === String(hintSet.id));
 
-      if (wordList.length === 0) return;
-
-      if (!answer) {
+      if (!dailyCharacter) {
         setMessage("no character :-( ", "error");
         return;
       }
 
-      initializeGame(dailyItem);
+      initializeGame();
     }
-    catch{
+    catch(error){
       console.log("unexpected error in dailyCharacterLoader", error);
+      setMessage("Couldn't load hints.", "error");
     }
   }
 
-  function initializeGame(item) {
+  function initializeGame() {
     slots.forEach(s => s.textContent = "");
     showHint(0);
     
@@ -178,12 +184,18 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function submission(){
-    if(gameOver || !answer) return;
+    if(gameOver || !dailyCharacter) return;
 
     const raw = input.value.trim();
     if (!raw) return;
 
-    if (guesses.some()(g => g.toLowerCase() === raw.toLowerCase())) {
+    const match = names.find(n => n.toLowerCase() === raw.toLowerCase());
+    if (!match) {
+      setMessage("Pick a character from the list.", "error");
+      return;
+    }
+
+    if (guesses.some(g => g.toLowerCase() === match.toLowerCase())) {
       setMessage(`You already guessed ${match}.`, "error");
       return;
     }
@@ -198,12 +210,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     showHint(guesses.length);
     const remaining = MAX_GUESSES - guesses.length;
-    setMessage(`Incorrect.`, "error");
+    setMessage(`Incorrect. ${remaining} ${remaining === 1 ? "guess" : "guesses"} left.`, "error");
     input.focus();
   }
 
   submitButton.addEventListener("click", submission);
-  loadDailyCharacter();
+  dailyCharacterLoader();
 
   function endGame(won) {
     gameOver = true;
@@ -211,9 +223,9 @@ document.addEventListener("DOMContentLoaded", () => {
     submitButton.disabled = true;
     closeList();
     if (won) {
-      setMessage(`Correct! The answer was ${answer.name}.`, "win");
+      setMessage(`Correct! The answer was ${dailyCharacter.name}.`, "win");
     } else {
-      setMessage(`Incorrect! The answer was ${answer.name}.`, "lose");
+      setMessage(`Incorrect! The answer was ${dailyCharacter.name}.`, "lose");
     }
   }
 
@@ -233,7 +245,7 @@ document.addEventListener("DOMContentLoaded", () => {
     } catch(e){}
   }
 
-  function loadHint(i){
+  function showHint(i){
     const label = i === MAX_GUESSES - 1 ? "Final Hint" : `Hint ${i + 1}`;
     slots[i].textContent = `${label}: ${hintSet[HINT_KEYS[i]]}`;
   }
@@ -244,7 +256,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function isCorrect(name) {
-    return name.toLowerCase() === answer.name.toLowerCase();
+    return name.toLowerCase() === dailyCharacter.name.toLowerCase();
   }
 });
 
@@ -260,4 +272,3 @@ if(Menu && MenuButton){
 
 }
 */
-
