@@ -25,6 +25,11 @@ body{
   flex-direction: column;
 }
 
+p{
+  justify-content: center;
+  align-items: center;
+}
+
 .warriordle{
   font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.15em;

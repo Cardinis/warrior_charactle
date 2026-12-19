@@ -223,9 +223,9 @@ document.addEventListener("DOMContentLoaded", () => {
     submitButton.disabled = true;
     closeList();
     if (won) {
-      setMessage(`Correct! The answer was ${dailyCharacter.name}.`, "win");
+      setMessage(`Correct! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "win");
     } else {
-      setMessage(`Incorrect! The answer was ${dailyCharacter.name}.`, "lose");
+      setMessage(`Incorrect! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "lose");
     }
   }
 
