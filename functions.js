@@ -14,6 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const HINT_KEYS = ["hint_one", "hint_two", "hint_three", "hint_four", "hint_five", "final_hint"];
   const MAX_GUESSES = HINT_KEYS.length; 
   const STORAGE_KEY = "charactle-state";
+  const LAUNCH_DATE = new Date("2027-12-19"); 
 
   let dailyCharacter = null;
   let hintSet = null;
@@ -239,7 +240,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function setMessage(msg, type = "") {
     message.textContent = msg;
-    message.className = "message" + (type ? " " + type : "");
+    message.className = "message" + (type ? " " + type : );
+  }
+
+  function isCorrect(name) {
+    return name.toLowerCase() === answer.name.toLowerCase();
   }
 });
 
