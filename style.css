@@ -388,3 +388,35 @@ h1{
 .suggestions li.active {
   background-color: var(--color-primary);
 }
+
+
+.message{
+  min-height: 1.5rem;
+  margin: 0;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-base);
+}
+
+.message.error{
+  color: #ffd7d0;
+}
+
+.message.win{
+  color: #d9f5c7;
+}
+
+.message.lose{
+  color: #ffd7d0;
+}
+
+.guess {
+  text-align: center;
+  align-items: center;
+}
+
+.submit_form:disabled,
+.submit_button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

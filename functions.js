@@ -240,7 +240,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function setMessage(msg, type = "") {
     message.textContent = msg;
-    message.className = "message" + (type ? " " + type : );
+    message.className = "message" + (type ? " " + type : "");
   }
 
   function isCorrect(name) {
