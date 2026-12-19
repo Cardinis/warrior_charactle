@@ -216,7 +216,31 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  function loadState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if(saved && saved.date === dailyString() && Array.isArray(saved.guesses)){
+        return saved.guesses;
+      }
+    } catch(e){}
+    return [];
+  }
 
+  function saveState() {
+    try{
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ date: dailyString(), guesses }));
+    } catch(e){}
+  }
+
+  function loadHint(i){
+    const label = i === MAX_GUESSES - 1 ? "Final Hint" : `Hint ${i + 1}`;
+    slots[i].textContent = `${label}: ${hintSet[HINT_KEYS[i]]}`;
+  }
+
+  function setMessage(msg, type = "") {
+    message.textContent = msg;
+    message.className = "message" + (type ? " " + type : "");
+  }
 });
 
 
