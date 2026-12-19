@@ -1,8 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
   const characters = JSON.parse(document.getElementById("characters").textContent);
-
-  const hintList = []
-  const current = hints[0];
   
   const MenuButton = document.getElementById('mobile-menu-button');
   const Menu = document.getElementById('mobile-menu');
@@ -10,6 +7,18 @@ document.addEventListener("DOMContentLoaded", () => {
   const names = [...new Set(characters.map(c => c.name))];
   const input = document.getElementById("character-input");
   const list = document.getElementById("suggestions");
+  const submitButton = document.getElementById("submit-button");
+  const message = document.getElementById("message");
+  const slots = document.querySelectorAll(".guess");
+
+  const HINT_KEYS = ["hint_one", "hint_two", "hint_three", "hint_four", "hint_five", "final_hint"];
+  const MAX_GUESSES = HINT_KEYS.length; 
+  const STORAGE_KEY = "charactle-state";
+
+  let dailyCharacter = null;
+  let hintSet = null;
+  let guesses = [];
+  let gameOver = false;
   let activeIndex = -1;
 
   //const characters = JSON.parse(document.getElementById("hints").textContent);
@@ -83,80 +92,133 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   input.addEventListener("blur", closeList);
-});
 
-let lastScrollTop = 0;
-const body = document.body;
 
-window.addEventListener('scroll', () => {
-  const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
-  if (currentScroll < 0) return;
+  let lastScrollTop = 0;
+  const body = document.body;
 
-  if (currentScroll > lastScrollTop) {
-    body.classList.add('scroll-down');
-  } 
-  else {
-    body.classList.remove('scroll-down');
-  }
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+    if (currentScroll < 0) return;
 
-  lastScrollTop = currentScroll;
-});
+    if (currentScroll > lastScrollTop) {
+      body.classList.add('scroll-down');
+    } 
+    else {
+      body.classList.remove('scroll-down');
+    }
+
+    lastScrollTop = currentScroll;
+  });
 
 // const LAUNCH_DATE = newDate("YYYY-MM-DD") <-------- UPDATE WHEN LAUNCHING
+// launch jan 1 2027 or ur a bum
 
-function Mulberry32(seedString) {
-    let seed = 0;
-    for (let i = 0; i < seedString.length; i++) {
-        seed = seedString.charCodeAt(i) + ((seed << 5) - seed);
+  function Mulberry32(seedString) {
+      let seed = 0;
+      for (let i = 0; i < seedString.length; i++) {
+          seed = seedString.charCodeAt(i) + ((seed << 5) - seed);
+      }
+
+      let t = seed + 0x6D2B79F5;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  }
+
+  function dailyString() {
+    const d = new Date();
+    const month = String(day.getMonth() + 1).padStart(2, '0');
+    const day = String(day.getDate()).padStart(2, '0');
+    return `${d.getFullYear()}-${month}-${day}`;
+  }
+
+  async function dailyCharacterLoader(){
+    try{
+      const response = await fetch('characters.json');
+      const allHints = await response.json();
+      const today = new Date();
+      
+      // filter characters when adding new ones
+      const playableCharacters = allHints.filter(character => character.playable);
+      const index = Math.floor(Mulberry32(dailyString()) * playableCharacters.length);
+
+      hintSet = playableCharacters[index];
+      answer = characters.find(c => c.id === String(hintSet.id));
+
+      if (wordList.length === 0) return;
+
+      if (!answer) {
+        setMessage("no character :-( ", "error");
+        return;
+      }
+
+      initializeGame(dailyItem);
     }
+    catch{
+      console.log("unexpected error in dailyCharacterLoader", error);
+    }
+  }
 
-    let t = seed + 0x6D2B79F5;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-}
-
-async function dailyCharacterLoader(){
-  try{
-    const response = await fetch('characters.json');
-    const wordList = await response.json();
-    const today = new Date();
+  function initializeGame(item) {
+    slots.forEach(s => s.textContent = "");
+    showHint(0);
     
-    if (wordList.length === 0) return;
-
-    const year = today.getFullYear();
-    const month = string(today.getMonth() + 1).padStart(2, '0');
-    const day = string(today.getDate().padStart(2, '0'));
-    const dailySeedString = '${year}-${month}-${day}'
-
-    const randomFloat = Mulberry32(dailySeedString);
-    const randomIndex = Math.floor(randomFloat * wordList.length);
-    const dailyItem = wordList[randomIndex];
-
-    initializeGame(dailyItem);
-  }
-  catch{
-    console.log("unexpected error in daily word list", error);
-  }
-}
-
-function initializeGame(item) {
-  
-}
-
-function submission(characterInput){
-  if characterInput === dailyItem{
-    winFunction();
-  }
-  else{
-    if hintsActive === 6{
-      loseFunction();
+    const saved = loadState();
+    for (const name of saved) {
+      guesses.push(name);
+      if (isCorrect(name)) {
+        for (let i = 1; i < guesses.length; i++) showHint(i);
+        return endGame(true);
+      }
+      if (guesses.length < MAX_GUESSES) showHint(guesses.length);
     }
-    else{
-      continue
+    if (guesses.length >= MAX_GUESSES) return endGame(false);
+  }
+
+  function submission(){
+    if(gameOver || !answer) return;
+
+    const raw = input.value.trim();
+    if (!raw) return;
+
+    if (guesses.some()(g => g.toLowerCase() === raw.toLowerCase())) {
+      setMessage(`You already guessed ${match}.`, "error");
+      return;
     }
-}
-loadDailyWord();
+
+    guesses.push(match);
+    input.value = "";
+    closeList();
+    saveState();
+
+    if(isCorrect(match)) return endGame(true);
+    if(guesses.length >= MAX_GUESSES) return endGame(false);
+
+    showHint(guesses.length);
+    const remaining = MAX_GUESSES - guesses.length;
+    setMessage(`Incorrect.`, "error");
+    input.focus();
+  }
+
+  submitButton.addEventListener("click", submission);
+  loadDailyCharacter();
+
+  function endGame(won) {
+    gameOver = true;
+    input.disabled = true;
+    submitButton.disabled = true;
+    closeList();
+    if (won) {
+      setMessage(`Correct! The answer was ${answer.name}.`, "win");
+    } else {
+      setMessage(`Incorrect! The answer was ${answer.name}.`, "lose");
+    }
+  }
+
+
+});
+
 
 
 /*
