@@ -222,6 +222,9 @@ document.addEventListener("DOMContentLoaded", () => {
     input.disabled = true;
     submitButton.disabled = true;
     closeList();
+
+    for (let i = 0; i < MAX_GUESSES; i++) showHint(i);
+
     if (won) {
       setMessage(`Correct! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "win");
     } else {

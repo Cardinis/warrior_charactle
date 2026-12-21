@@ -25,10 +25,25 @@ body{
   flex-direction: column;
 }
 
-p{
-  justify-content: center;
-  align-items: center;
+.oogabooha{
+  text-align: center;
+  max-width: 40rem;      
+  margin: 1rem auto;  
+  padding: 0 1rem;    
+  color: var(--color-line);
 }
+
+.footer-message{
+    text-align: center;
+  color: white;
+}
+
+.suggestion-forms-link{
+ color: var(--color-line);
+ text-align:center;
+ font-size: 2em;
+}
+
 
 .warriordle{
   font-family: 'Playfair Display', Georgia, serif;
@@ -186,7 +201,7 @@ h1{
   font-weight: 500;
 }
 
-.submit_button {
+.submit-button {
   width: 15%;
   box-sizing: border-box;
   background-color: var(--color-primary);
@@ -204,7 +219,7 @@ h1{
   cursor: pointer;
 }
 
-.submit_button:hover {
+.submit-button:hover {
   background-color: var(--color-primary-hover);
 }
 
