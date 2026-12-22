@@ -222,9 +222,9 @@ document.addEventListener("DOMContentLoaded", () => {
     input.disabled = true;
     submitButton.disabled = true;
     closeList();
-
+    
     for (let i = 0; i < MAX_GUESSES; i++) showHint(i);
-
+    
     if (won) {
       setMessage(`Correct! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "win");
     } else {
@@ -263,6 +263,13 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
+
+
+function menu_slide() {
+  const open = document.getElementById("mobile-menu").classList.toggle("active");
+  document.getElementById("menu-backdrop").classList.toggle("active", open);
+  document.getElementById("menu-button").setAttribute("aria-expanded", open);
+}
 
 
 /*

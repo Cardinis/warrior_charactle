@@ -1,0 +1,99 @@
+.mobile-menu-button {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger-line {
+  width: 25px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: var(--color-base);
+}
+
+.menu-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1001;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+.menu-backdrop.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(20rem, 85vw);
+  box-sizing: border-box;
+  padding: 1rem 1.25rem;
+  overflow-y: auto;
+  background-color: var(--color-header);
+  color: var(--color-base);
+  z-index: 1002;
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition: transform 0.3s, visibility 0.3s;
+}
+
+.mobile-menu.active {
+  transform: translateX(0);
+  visibility: visible;
+}
+
+.mobile-menu h2 {
+  color: var(--color-base);
+  text-align: left;
+  margin: 0.5rem 0 1rem;
+}
+
+.mobile-menu a {
+  display: block;
+  clear: both;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--clue-border);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.3rem;
+  color: var(--color-base);
+  text-decoration: none;
+}
+
+.mobile-menu a:hover,
+.mobile-menu a:focus-visible {
+  background-color: var(--color-primary);
+}
+
+.menu-close {
+  float: right;
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--color-base);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu,
+  .menu-backdrop {
+    transition: none;
+  }
+}

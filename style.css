@@ -2,7 +2,7 @@
   --color-primary: #c49a6c;
   --color-primary-hover: #d8ac7c;
   --color-base: #ebe3e3;
-  --color-header: #482f28;
+  --color-header: #2a211f;
   --color-line: #241a17;
 
   --clue-text: #484645;
@@ -25,6 +25,12 @@ body{
   flex-direction: column;
 }
 
+h2{
+  text-align: center;
+  color: white;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
 .oogabooha{
   text-align: center;
   max-width: 40rem;      
@@ -42,6 +48,10 @@ body{
  color: var(--color-line);
  text-align:center;
  font-size: 2em;
+  display: block;
+  width: fit-content;
+  margin: 1rem auto;
+  background-color:var(--color-base);
 }
 
 
@@ -107,6 +117,10 @@ h1{
     left: 0;
     height: var(--footer-height);
   }
+  
+  .submit_form {
+    width:80%
+  }
 }
 
 @media screen and (max-width: 768px) {
@@ -141,19 +155,7 @@ h1{
     gap: 0.35rem;
     letter-spacing: 0.01em;
   }
-
-  .footer {
-    display: flex;
-    justify-content: center;
-    background-color: var(--color-header);
-    align-items: center;
-    position: relative;
-    width: 100%;
-    bottom: 0;
-    left: 0;
-    padding-bottom: env(safe-area-inset-bottom);
-    height: var(--header-footer-height);
-  }
+  
 }
 
 .spacing{
@@ -178,12 +180,11 @@ h1{
 .submit_container {
   display: flex;
   flex-direction: row;
-  align-items: flex-start;   /* button and input share the same top edge */
+  align-items: flex-start;  
   gap: 1rem;
   width: 100%;
 }
 .submit_form {
-  width: 80%;
   box-sizing: border-box;
   background-color: var(--clue-bg);
   border: 1px solid var(--clue-border);
@@ -192,7 +193,7 @@ h1{
   font-weight: 600;
   font-size: 1.1rem;
   color: var(--clue-text);
-  margin: 1rem 0;            /* gives the 1rem gap above the row, on top of the box's .5rem gap */
+  margin: 1rem 0;           
   min-height: 3rem;
 }
 
@@ -212,7 +213,7 @@ h1{
   font-size: 1.1rem;
   color: var(--color-header);
   margin: 1rem 0 0;
-  min-height: 4rem;          /* taller than the input, as in your screenshot */
+  min-height: 4rem;   
   display: flex;
   align-items: center;
   justify-content: center;
@@ -232,8 +233,8 @@ h1{
   flex-direction: column;
   align-items: center;
 
-  gap: .5rem;              /* space between guesses only */
-  padding: 1rem;        /* space between the box edge and the guesses */
+  gap: .16rem;     
+  padding: .37rem;  
   box-sizing: border-box;
   border: 2px solid var(--clue-border);
 }
@@ -252,14 +253,11 @@ h1{
   justify-content: center;
 }
 
-.dotted-background {
-  background-color: var(--color-base);
-  background-image: radial-gradient(var(--color-spot) 1px, transparent 1px);
-  background-size: 20px 20px;
-  background-repeat: repeat;
-  min-height: 100dvh;                    /* accounts for mobile browser toolbars */
-  padding-bottom: var(--footer-height);  /* keeps content from hiding under the footer */
-  box-sizing: border-box;
+.kitty-paw-bg{
+ background-image:url("KittyPaw2.png"); 
+ background-size: 50%;
+ background-repeat: repeat;
+  
 }
 
 /*
@@ -375,8 +373,8 @@ h1{
 }
 
 .submit_form {
-  width: 100%;   /* was 80% */
-  margin: 0;     /* was 1rem 0 */
+  width: 100%; 
+  margin: 0;   
 }
 
 .suggestions {
@@ -439,4 +437,145 @@ h1{
 .submit_button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+.credit-box{
+  background-color: var(--guess-box);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 40rem;
+  display: flex;
+  flex-direction: row;
+  margin: .5em;
+
+  gap: .16rem;     
+  padding: 0.27rem;  
+  box-sizing: border-box;
+  border: 2px solid var(--clue-border);
+}
+
+.credit-image{
+  border-radius: 50%;
+  height: 12em;
+  width: auto;
+  padding: 1em;
+}
+
+.credit-info{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* centers name + text beside the image */
+  padding-right: 1em;
+  color: #241a17;
+}
+
+.credit-name{
+  font-family: 'Playfair Display', Georgia, serif;
+  text-align: left;
+  color: #241a17;
+}
+
+.credit-box{
+  flex-direction: row;
+  align-items: center;
+}
+
+.credit-image{
+  width: 35%;
+  max-width: 12em;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.credit-info{
+  flex: 1;
+  min-width: 0; 
+  padding-right: 1em;
+  color: #241a17;
+}
+
+.credit-name{
+  margin: 0; 
+  text-align: left;
+  overflow-wrap: anywhere;
+  font-size: 2.5em;
+}
+
+.credit-info p{
+  margin: 0;
+}
+
+.credit-link{
+  display: contents;  
+}
+
+.credit-link:focus-visible img{
+  outline: 3px solid var(--color-line); 
+}
+.layout.credits-list{
+  flex-direction: column;
+  align-items: center;    
+  gap: 1.5rem;      
+}
+
+.credits-list .credit-box{
+  margin: 0;    
+}
+
+@media screen and (max-width: 768px) {
+  .layout {
+    padding: 0 0.5rem;
+  }
+
+  .submit_container {
+    gap: 0.6rem;
+    align-items: center; 
+  }
+
+  .autocomplete {
+    flex: 1;          
+    min-width: 0;
+  }
+
+  .submit_form {
+    height: 2.75rem;
+    min-height: 0;
+    padding: 0 0.75rem;
+  }
+
+  .submit-button {
+    flex: 0 0 auto;
+    width: auto;          
+    height: 2.5rem;
+    min-height: 0;
+    margin: 0;
+    padding: 0 0.9rem;
+    font-size: 1rem;
+  }
+  
+  body {
+    padding-bottom: 0;
+  }
+
+  .footer {
+    height: auto;
+    background-color: var(--color-header);
+    padding: 0.5rem 1rem calc(0.5rem + env(safe-area-inset-bottom));
+  }
+
+  .footer-message {
+    margin: 0;
+    font-size: 0.9rem;
+    color: white;
+  }
+  
+  .credit-name{
+    font-size:1.4rem;
+  }
+  
+  .warriordle{
+    font-size: 1.3rem;;
+  }
 }
