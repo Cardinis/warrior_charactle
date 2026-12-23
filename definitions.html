@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Definitions | Warrior Charactle</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="style.css" />
+    <script src="functions.js" defer></script>
+
+  </head>
+  <body>
+<div class="kitty-paw-bg">
+  <div class="header">
+  
+  
+  <button id="menu-button" class="mobile-menu-button" type="button"
+        onclick="menu_slide()" aria-label="Open credits" aria-expanded="false">
+  <span class="hamburger-line"></span>
+  <span class="hamburger-line"></span>
+  <span class="hamburger-line"></span>
+</button>
+
+
+
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Menu">
+    <button class="menu-close" type="button" onclick="menu_slide()" aria-label="Close menu">&times;</button>
+    <a href="index.html">Game</a>
+    <a href="definitions.html">Definitions</a>
+    <a href="credits.html">Credits</a>
+  </nav>
+  
+      <div class="heading">
+
+<h1><a href='https://cardinis.neocities.org/' class="title-header warriordle">Warrior Charactle</a></h1>
+  </div>
+    </div>
+    
+        
+    <div class="spacing"></div>
+    <div class="container">
+    <div class="layout">
+    
+      <div class="guess-box definition">
+      <h2>Term Definitions</h2>
+        <h1 class="title-header goop">Protagonist</h1>
+       <p class="guess">A character is considered a protagonist if their pov is shown in a book, including main arc books, super editions, novellas. They are not considered a protagonist if their pov is shown in a field guide or a manga.</p>
+        <h1 class="title-header goop">Villains</h1>
+        <p class="guess">A character is considered a villain if they act out of malicious intent and drive conflict. A character who acts antagonistically but is not set up by the plot to be a villain is not considered a villain (Blackstar, Tigerheart), not are characters who contribute to the creation of a villain within their lore (Ruby/Socks, Appledusk)</p>
+        <h1 class="title-header goop">Temporary</h1>
+        <p class="guess">The character was in a position or clan for atleast a portion of a book. If a character switches clans for multiple books or an arc before ultimately switching back, they are considered temporary residents of that clan rather than switching clans twice.</p>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+
+      </div>
+    </div>    <div class="spacing"></div>
+
+    </div>
+    </div>
+      <div class="footer">
+      <p class="footer-message">Not affiliated with HarperCollins or the Erin Hunter team.</p> <br>
+    </div>
+  </body>
+</html>

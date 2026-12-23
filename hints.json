@@ -238,9 +238,9 @@
         "hint_one": "This character was a protagonist.",
         "hint_two": "They are described as having red fur.",
         "hint_three": "They are a current medicine cat.",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_four": "Two of their littermates died.",
+        "hint_five": "They are the child of two protagonists.",
+        "final_hint": "This character brought a rogue kitten to the clan."
     },
     {
         "id": "28",
@@ -253,21 +253,21 @@
     },
     {
         "id": "29",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character has gray fur.",
+        "hint_two": "This character had one other littermate.",
+        "hint_three": "This character is half-clan.",
+        "hint_four": "They have multiple half-siblings.",
+        "hint_five": "They do not live in their birth clan.",
+        "final_hint": "This character never knew their mother."
     },
     {
         "id": "30",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character does not live in the clans.",
+        "hint_two": "They have a mate and four kits.",
+        "hint_three": "They first appeared in Moonrise.",
+        "hint_four": "They are described as having brown tabby fur.",
+        "hint_five": "This character lived with a clan temporarily.",
+        "final_hint": "This character is featured with their brother in an Ultimate Guide artwork."
     },
     {
         "id": "31",
@@ -280,12 +280,12 @@
     },
     {
         "id": "32",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character appears in The Prophecies Begin.",
+        "hint_two": "They first appear as a queen.",
+        "hint_three": "This character is littermates with a leader.",
+        "hint_four": "They are described as a tortoiseshell with white.",
+        "hint_five": "They are friends with Firestar.",
+        "final_hint": "Their son is killed by Tigerstar."
     },
     {
         "id": "33",
@@ -316,12 +316,12 @@
     },
 	{
         "id": "36",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character is related to a Clan deputy.",
+        "hint_two": "This character traveled to SkyClan's gorge.",
+        "hint_three": "They have lived in three clans.",
+        "hint_four": "They were named after a scent.",
+        "hint_five": "This character named a kit after a friend.",
+        "final_hint": "This character was one of the Lights in the Mist."
     },
 	{
         "id": "37",
