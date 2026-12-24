@@ -231,7 +231,7 @@ document.addEventListener("DOMContentLoaded", () => {
       setMessage(`Incorrect! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "lose");
     }
     
-    shareResults();
+    shareResults(won);
   }
 
   function loadState() {
@@ -264,15 +264,20 @@ document.addEventListener("DOMContentLoaded", () => {
     return name.toLowerCase() === dailyCharacter.name.toLowerCase();
   }
 
-  function shareResults() {
-    const squares = guesses.map(g => isCorrect(g) ? "🟩" : "🟥").join("");
+  function shareResults(won) {
+
+    const squares = Array.from({ length: MAX_GUESSES }, (_, i) => {
+      if (i >= guesses.length) return "🟩"; 
+      return isCorrect(guesses[i]) ? "🟩" : "🟥";
+    }).join("");
+
     const count = guesses.length;
 
       const headline = won
       ? `You won in ${count} ${count === 1 ? "guess" : "guesses"}!`
       : "Out of guesses!";
 
-    const text = `Warrior Charactle ${dailyString()}\n${squares}\nPlay at: https://cardinis.neocities.org/`;
+    const text = `I got today's wordle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/!`;
 
 
     const dialog = document.createElement("dialog");
@@ -292,19 +297,20 @@ document.addEventListener("DOMContentLoaded", () => {
     dialog.querySelector(".share-preview").textContent = text;
 
     const status = dialog.querySelector(".results-status");
+
+
     dialog.querySelector(".results-close").addEventListener("click", () => dialog.close());
     dialog.querySelector(".share-copy").addEventListener("click", async () => {
       try {
-        if (navigator.share) {
-          await navigator.share({ text });
-        } else {
-          await navigator.clipboard.writeText(text);
-          status.textContent = "Copied to clipboard!";
-        }
+        await navigator.clipboard.writeText(text);
+        status.textContent = "Copied to clipboard!";
       } catch (e) {
         if (e.name !== "AbortError") status.textContent = "Couldn't share or copy results.";
       }
     });
+
+    document.body.appendChild(dialog);
+    dialog.showModal();
   }
 });
 
