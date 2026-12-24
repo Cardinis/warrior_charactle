@@ -626,6 +626,60 @@ h1{
   }
 }
 
+.results-dialog{
+  position: fixed;
+  width: min(22rem, 90vw);
+  padding: 2.5rem 1.25rem 1rem;
+  text-align: center;
+  background-color: var(--color-base);
+  color: var(--color-line);
+  border: 2px solid var(--guess-box);
+  border-radius: 12px;
+}
+
+.results-dialog::backdrop{
+  background: rgba(0, 0, 0, 0.6);
+}
+
+
+.results-dialog h3{
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.results-close{
+  position: absolute;
+  top: 0.25rem;
+  right: 0.5rem;
+  background: transparent;
+  border: none;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--color-line);
+  cursor: pointer;
+}
+
+.share-preview{
+  white-space: pre-line;    /* keeps the line breaks */
+  overflow-wrap: anywhere;
+}
+
+.share-copy{
+  background-color: var(--color-primary);
+  color: var(--color-header);
+  border: 1px solid var(--clue-border);
+  border-radius: 8px;
+  padding: 0.5rem 2rem;
+  cursor: pointer;
+}
+
+.share-copy:hover{
+  background-color: var(--color-primary-hover);
+}
+
+.results-status{
+  min-height: 1.5rem;
+  margin: 0.5rem 0 0;
+}
 
 @media screen and (max-width: 380px){
   .guess { 

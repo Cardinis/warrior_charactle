@@ -230,6 +230,8 @@ document.addEventListener("DOMContentLoaded", () => {
     } else {
       setMessage(`Incorrect! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "lose");
     }
+    
+    shareResults();
   }
 
   function loadState() {
@@ -261,6 +263,49 @@ document.addEventListener("DOMContentLoaded", () => {
   function isCorrect(name) {
     return name.toLowerCase() === dailyCharacter.name.toLowerCase();
   }
+
+  function shareResults() {
+    const squares = guesses.map(g => isCorrect(g) ? "🟩" : "🟥").join("");
+    const count = guesses.length;
+
+      const headline = won
+      ? `You won in ${count} ${count === 1 ? "guess" : "guesses"}!`
+      : "Out of guesses!";
+
+    const text = `Warrior Charactle ${dailyString()}\n${squares}\nPlay at: https://cardinis.neocities.org/`;
+
+
+    const dialog = document.createElement("dialog");
+    dialog.className = "results-dialog";
+    dialog.setAttribute("aria-labelledby", "results-title");
+    dialog.innerHTML = `
+      <button type="button" class="results-close" aria-label="Close">&times;</button>
+      <h3 id="results-title"></h3>
+      <p class="results-answer"></p>
+      <p class="share-preview"></p>
+      <button type="button" class="share-copy">Share</button>
+      <p class="results-status" role="status"></p>`;
+
+    dialog.querySelector("h3").textContent = headline;
+    dialog.querySelector(".results-answer").textContent =
+      `The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`;
+    dialog.querySelector(".share-preview").textContent = text;
+
+    const status = dialog.querySelector(".results-status");
+    dialog.querySelector(".results-close").addEventListener("click", () => dialog.close());
+    dialog.querySelector(".share-copy").addEventListener("click", async () => {
+      try {
+        if (navigator.share) {
+          await navigator.share({ text });
+        } else {
+          await navigator.clipboard.writeText(text);
+          status.textContent = "Copied to clipboard!";
+        }
+      } catch (e) {
+        if (e.name !== "AbortError") status.textContent = "Couldn't share or copy results.";
+      }
+    });
+  }
 });
 
 
@@ -270,6 +315,7 @@ function menu_slide() {
   document.getElementById("menu-backdrop").classList.toggle("active", open);
   document.getElementById("menu-button").setAttribute("aria-expanded", open);
 }
+
 
 
 /*
