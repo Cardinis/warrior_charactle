@@ -10,24 +10,22 @@ document.addEventListener("DOMContentLoaded", () => {
   const submitButton = document.getElementById("submit-button");
   const message = document.getElementById("message");
   const slots = document.querySelectorAll(".guess");
-
-  const HINT_KEYS = ["hint_one", "hint_two", "hint_three", "hint_four", "hint_five", "final_hint"];
-  const MAX_GUESSES = HINT_KEYS.length; 
-  const STORAGE_KEY = `charactle-state-${PUZZLE}`;
-
-  const START_DATE = new Date("2026-11-21");
+  
+  const START_DATE = new Date("2026-12-21");
   const now = new Date();
   const TODAY = (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - FIRST_DAY) / 86400000 + 1;
   const requested = Number(new URLSearchParams(location.search).get("day"));
   const PUZZLE = Number.isInteger(requested) && requested >= 1 && requested <= TODAY ? requested : TODAY;
+  
+  const HINT_KEYS = ["hint_one", "hint_two", "hint_three", "hint_four", "hint_five", "final_hint"];
+  const MAX_GUESSES = HINT_KEYS.length; 
+  const STORAGE_KEY = `charactle-state-${PUZZLE}`;
   
   let dailyCharacter = null;
   let hintSet = null;
   let guesses = [];
   let gameOver = false;
   let activeIndex = -1;
-
-  //const characters = JSON.parse(document.getElementById("hints").textContent);
 
   function closeList() {
     list.hidden = true;
@@ -139,7 +137,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function dailyString() {
-    const d = new Date(2026, 11, 20 + PUZZLE);
+    const d = new Date(2026, 12, 21 + PUZZLE);
     const month = String(d.getMonth() + 1).padStart(2, '0');
     const day = String(d.getDate()).padStart(2, '0');
     return `${d.getFullYear()}-${month}-${day}`;
@@ -321,23 +319,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
-
-
 function menu_slide() {
   const open = document.getElementById("mobile-menu").classList.toggle("active");
   document.getElementById("menu-backdrop").classList.toggle("active", open);
   document.getElementById("menu-button").setAttribute("aria-expanded", open);
 }
-
-
-
-/*
-if(Menu && MenuButton){
-  MenuButton.addEventListener('click', menu_slide() {
-    MenuButton.classList.toggle('active');
-    Menu.classList.toggle('active');
-    if(menu)
-  }
-
-}
-*/
