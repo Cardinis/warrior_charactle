@@ -13,7 +13,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const HINT_KEYS = ["hint_one", "hint_two", "hint_three", "hint_four", "hint_five", "final_hint"];
   const MAX_GUESSES = HINT_KEYS.length; 
-  const STORAGE_KEY = "charactle-state";
+  const STORAGE_KEY = `charactle-state-${PUZZLE}`;
+
+  const START_DATE = new Date("2026-11-21");
+  const now = new Date();
+  const TODAY = (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - FIRST_DAY) / 86400000 + 1;
+  const requested = Number(new URLSearchParams(location.search).get("day"));
+  const PUZZLE = Number.isInteger(requested) && requested >= 1 && requested <= TODAY ? requested : TODAY;
   
   let dailyCharacter = null;
   let hintSet = null;
@@ -133,7 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function dailyString() {
-    const d = new Date();
+    const d = new Date(2026, 11, 20 + PUZZLE);
     const month = String(d.getMonth() + 1).padStart(2, '0');
     const day = String(d.getDate()).padStart(2, '0');
     return `${d.getFullYear()}-${month}-${day}`;
@@ -277,8 +283,9 @@ document.addEventListener("DOMContentLoaded", () => {
       ? `You won in ${count} ${count === 1 ? "guess" : "guesses"}!`
       : "Out of guesses!";
 
-    const text = `I got today's wordle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/!`;
-
+    const textWin = `Warrior Charactle #${PUZZLE}\n I got today's wordle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/!`;
+    const textLose = `Warrior Charactle #${PUZZLE}\n I didn't get today's wordle :( \n${squares}\n Play at https://cardinis.neocities.org/!`;
+    const text = won ? textWin : textLose;
 
     const dialog = document.createElement("dialog");
     dialog.className = "results-dialog";
