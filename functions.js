@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
   
   const START_DATE = new Date("2026-12-21");
   const now = new Date();
-  const TODAY = (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - FIRST_DAY) / 86400000 + 1;
+  const TODAY = (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - START_DATE) / 86400000 + 1;
   const requested = Number(new URLSearchParams(location.search).get("day"));
   const PUZZLE = Number.isInteger(requested) && requested >= 1 && requested <= TODAY ? requested : TODAY;
   
