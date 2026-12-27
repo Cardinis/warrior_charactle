@@ -244,12 +244,12 @@
     },
     {
         "id": "28",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This cat has pale blue eyes",
+        "hint_two": "They were a foster sibling to a protagonist",
+        "hint_three": "This cat was mentored by a cat outside of their own clan",
+        "hint_four": "They were fed deathberries",
+        "hint_five": "Their apprenticeship only lasted 2 moons",
+        "final_hint": "This cat took another to the moonpool to be resurrected"
     },
     {
         "id": "29",
@@ -379,12 +379,12 @@
     },
 	{
         "id": "43",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This cat returned to a clan they left",
+        "hint_two": "They were mentored by a future clan deputy",
+        "hint_three": "They have an adoptive mother",
+        "hint_four": "This cat was deemed a codebreaker by the impostor",
+        "hint_five": "This cat has chosen not to have children despite having a mate",
+        "final_hint": "This cat has been described as the ‘most chicken-like’ of any Warriors character by one of the Erins"
     },
 	{
         "id": "44",
