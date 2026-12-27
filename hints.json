@@ -19,7 +19,7 @@
     },
     {
         "id": "3",
-        "hint_one": "This character was featured from The Prophecy Begins until Omen of the Stars.",
+        "hint_one": "This character was featured from The Prophecies Begin until Omen of the Stars.",
         "hint_two": "This character was an apprentice during Into the Wild.",
         "hint_three": "This character died in a Super Edition.",
         "hint_four": "This character had seven children.",
@@ -51,7 +51,7 @@
         "hint_three": "This character directly killed four cats.",
         "hint_four": "This character was an antagonist.",
         "hint_five": "This character died in The Darkest Hour.",
-        "final_hint": "This character combined two clans in The Prophecy Begins."
+        "final_hint": "This character combined two clans in The Prophecies Begin."
     },
     {
         "id": "7",
@@ -64,7 +64,7 @@
     },
     {
         "id": "8",
-        "hint_one": "This character first appeared as a kit in The Prophecy Begins.",
+        "hint_one": "This character first appeared as a kit in The Prophecies Begin.",
         "hint_two": "This character was killed twice.",
         "hint_three": "This character was an antagonist in two arcs.",
         "hint_four": "This character went to Starclan after their death.",
@@ -83,7 +83,7 @@
     {
         "id": "10",
         "hint_one": "This character was a protagonist.",
-        "hint_two": "This character was introduced in The Prophecy Begins.",
+        "hint_two": "This character was introduced in The Prophecies Begin.",
         "hint_three": "This character was a leader of a clan.",
         "hint_four": "This character is named after another leader.",
         "hint_five": "This character has a super edition.",
@@ -119,7 +119,7 @@
 	    {
         "id": "14",
         "hint_one": "This character was part of a prophecy.",
-        "hint_two": "They were introduced in The Prophecy Begins.",
+        "hint_two": "They were introduced in The Prophecies Begin.",
         "hint_three": "This character was temporarily held captive.",
         "hint_four": "This character has their own manga.",
         "hint_five": "They are described as having gray tabby fur.",
@@ -148,7 +148,7 @@
         "hint_one": "This character first appeared in Into The Wild.",
         "hint_two": "This character did not choose their clan role.",
         "hint_three": "They were killed during The New Prophecy.",
-        "hint_four": "This character was three littermates.",
+        "hint_four": "This character has three littermates.",
         "hint_five": "They do not look similar to their family members.",
         "final_hint": "They were killed by a badger."
     },
@@ -185,7 +185,7 @@
         "hint_two": "They had three children.",
         "hint_three": "This character is an antagonist.",
         "hint_four": "They have their own novella.",
-        "hint_five": "This character is described as being a tortoishell.",
+        "hint_five": "This character is described as being a tortoisehell.",
         "final_hint": "They killed 2 cats directly and 1 indirectly."
     },
     {
@@ -244,12 +244,12 @@
     },
     {
         "id": "28",
-        "hint_one": "This cat has pale blue eyes",
-        "hint_two": "They were a foster sibling to a protagonist",
-        "hint_three": "This cat was mentored by a cat outside of their own clan",
-        "hint_four": "They were fed deathberries",
-        "hint_five": "Their apprenticeship only lasted 2 moons",
-        "final_hint": "This cat took another to the moonpool to be resurrected"
+        "hint_one": "This cat has pale blue eyes.",
+        "hint_two": "They were a foster sibling to a protagonist.",
+        "hint_three": "This cat was mentored by a cat outside of their own clan.",
+        "hint_four": "They were fed deathberries.",
+        "hint_five": "Their apprenticeship only lasted 2 moons.",
+        "final_hint": "This cat took another to the Moonpool to be resurrected."
     },
     {
         "id": "29",
@@ -271,12 +271,12 @@
     },
     {
         "id": "31",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character does not live in the clans.",
+        "hint_two": "They are described as having brown tabby fur.",
+        "hint_three": "They hold a leadership position in a group.",
+        "hint_four": "They first featured in The New Prophecy.",
+        "hint_five": "This character died from old age.",
+        "final_hint": "They lost faith before their death."
     },
     {
         "id": "32",
@@ -289,20 +289,20 @@
     },
     {
         "id": "33",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character appeared in a super edition.",
+        "hint_two": "This character is described as having orange-and-gray fur.",
+        "hint_three": "They only appear in the books as an elder.",
+        "hint_four": "This character has no none mate and one daughter.",
+        "hint_five": "This character appears to a medicine cat.",
+        "final_hint": "They are related to a super edition protagonist."
     },
     {
         "id": "34",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
+        "hint_one": "This character appeared in a super edition.",
+        "hint_two": "This character is littermates with a villain.",
+        "hint_three": "They give a leader a life.",
         "hint_four": "",
-        "hint_five": "",
+        "hint_five": "This character is killed in a novella.",
         "final_hint": ""
     },
 	{
@@ -744,7 +744,7 @@
         "hint_three": "This cat was in a forbidden relationship.",
         "hint_four": "This character is currently a deputy.",
         "hint_five": "This character has powers.",
-        "final_hint": "This character has yellow, ticked tabby fur."
+        "final_hint": "This character has yellow fur."
     },
     {
         "id": "84",
