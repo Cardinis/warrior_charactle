@@ -10,22 +10,21 @@ document.addEventListener("DOMContentLoaded", () => {
   const submitButton = document.getElementById("submit-button");
   const message = document.getElementById("message");
   const slots = document.querySelectorAll(".guess");
-  
-  const START_DATE = new Date("2026-12-21");
-  const now = new Date();
-  const TODAY = (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - START_DATE) / 86400000 + 1;
-  const requested = Number(new URLSearchParams(location.search).get("day"));
-  const PUZZLE = Number.isInteger(requested) && requested >= 1 && requested <= TODAY ? requested : TODAY;
-  
+
   const HINT_KEYS = ["hint_one", "hint_two", "hint_three", "hint_four", "hint_five", "final_hint"];
   const MAX_GUESSES = HINT_KEYS.length; 
+  const TODAY = numberFromDate();
+  const requested = Number(new URLSearchParams(location.search).get("day"));
+  const PUZZLE = Number.isInteger(requested) && requested >= 1 && requested <= TODAY ? requested : TODAY;
   const STORAGE_KEY = `charactle-state-${PUZZLE}`;
-  
+
   let dailyCharacter = null;
   let hintSet = null;
   let guesses = [];
   let gameOver = false;
   let activeIndex = -1;
+
+  //const characters = JSON.parse(document.getElementById("hints").textContent);
 
   function closeList() {
     list.hidden = true;
@@ -137,10 +136,14 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function dailyString() {
-    const d = new Date(2026, 12, 21 + PUZZLE);
+    return formatDate(dateFromNumber(PUZZLE));
+
+/* 
+    const d = new Date();
     const month = String(d.getMonth() + 1).padStart(2, '0');
     const day = String(d.getDate()).padStart(2, '0');
-    return `${d.getFullYear()}-${month}-${day}`;
+    return `${d.getFullYear()}-${month}-${day}`; 
+*/
   }
 
   async function dailyCharacterLoader(){
@@ -281,8 +284,8 @@ document.addEventListener("DOMContentLoaded", () => {
       ? `You won in ${count} ${count === 1 ? "guess" : "guesses"}!`
       : "Out of guesses!";
 
-    const textWin = `Warrior Charactle #${PUZZLE}\n I got today's wordle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/!`;
-    const textLose = `Warrior Charactle #${PUZZLE}\n I didn't get today's wordle :( \n${squares}\n Play at https://cardinis.neocities.org/!`;
+    const textWin = `Charactle #${PUZZLE}\n I got today's warrior charactle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/ !`;
+    const textLose = `Charactle #${PUZZLE}\n I didn't get today's warrior charactle :( \n${squares}\n Play at https://cardinis.neocities.org/ !`;
     const text = won ? textWin : textLose;
 
     const dialog = document.createElement("dialog");
@@ -318,6 +321,8 @@ document.addEventListener("DOMContentLoaded", () => {
     dialog.showModal();
   }
 });
+
+
 
 function menu_slide() {
   const open = document.getElementById("mobile-menu").classList.toggle("active");
