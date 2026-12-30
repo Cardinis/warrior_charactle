@@ -28,6 +28,14 @@ function formatDate(d) {
   return `${d.getFullYear()}-${month}-${day}`;
 }
 
+function scheduledId(n) {
+  return n < numberFromDate() ? SCHEDULE[n] : undefined;
+}
+
+function saveKey(type, n) {
+  return `charactle-${type}-${n}-${scheduledId(n) ?? "auto"}`;
+}
+
 function menu_slide() {
   const open = document.getElementById("mobile-menu").classList.toggle("active");
   document.getElementById("menu-backdrop").classList.toggle("active", open);
@@ -38,11 +46,12 @@ function renderArchive(grid) {
   grid.innerHTML = "";
   for (let n = numberFromDate() - 1; n >= 1; n--) {
     let result = null;
-    try { result = localStorage.getItem(`charactle-result-${n}`); } catch (e) {}
+    try { result = localStorage.getItem(saveKey("result", n)); } catch (e) {}
     const mark = result === "win" ? '<span class="win" aria-label="Won">✓</span>'
                : result === "loss" ? '<span class="loss" aria-label="Lost">✗</span>' : "";
+    const date = dateFromNumber(n).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
     grid.insertAdjacentHTML("beforeend",
-      `<a class="archive-tile" href="index.html?day=${n}">#${n}${mark}</a>`);
+      `<a class="archive-tile" href="index.html?day=${n}"><span>Day #${n}</span><small>${date}</small>${mark}</a>`);
   }
 }
 
@@ -57,6 +66,10 @@ function addDayArrows(box) {
 
   box.querySelector("h2").insertAdjacentHTML("afterend",
     `<nav class="day-nav">${arrow(day - 1, "&larr;", "Previous day")}<span>#${day}</span>${arrow(day + 1, "&rarr;", "Next day")}</nav>`);
+
+  // back button, below the guess box
+  box.closest(".layout").insertAdjacentHTML("afterend",
+    '<a class="back-button" href="archive.html">Go back to archive</a>');
 }
 
 document.addEventListener("DOMContentLoaded", () => {

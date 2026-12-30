@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const TODAY = numberFromDate();
   const requested = Number(new URLSearchParams(location.search).get("day"));
   const PUZZLE = Number.isInteger(requested) && requested >= 1 && requested <= TODAY ? requested : TODAY;
-  const STORAGE_KEY = `charactle-state-${PUZZLE}`;
+  const STORAGE_KEY = saveKey("state", PUZZLE);
 
   let dailyCharacter = null;
   let hintSet = null;
@@ -158,8 +158,15 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       const index = Math.floor(Mulberry32(dailyString()) * playableCharacters.length);
 
-      hintSet = playableCharacters[index];
-      dailyCharacter = characters.find(c => c.id === String(hintSet.id));
+      const chosen = scheduledId(PUZZLE);
+      hintSet = chosen === undefined
+        ? playableCharacters[index]
+        : playableCharacters.find(h => String(h.id) === String(chosen));
+      if (!hintSet) {
+        setMessage(`Character ${chosen} is missing hints.`, "error");
+        return;
+      }
+     dailyCharacter = characters.find(c => c.id === String(hintSet.id));
 
       if (!dailyCharacter) {
         setMessage("no character :-( ", "error");
@@ -238,7 +245,7 @@ document.addEventListener("DOMContentLoaded", () => {
       setMessage(`Incorrect! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "lose");
     }
     
-    try { localStorage.setItem(`charactle-result-${PUZZLE}`, won ? "win" : "loss"); } catch (e) {}
+    try { localStorage.setItem(saveKey("result", PUZZLE), won ? "win" : "loss"); } catch (e) {}
     shareResults(won);
   }
 
