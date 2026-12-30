@@ -389,11 +389,11 @@
 	{
         "id": "44",
         "hint_one": "This character appeared in a super edition.",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_two": "This character was a member of Thunderclan.",
+        "hint_three": "They were described as having white and gray fur.",
+        "hint_four": "This character also appeared in a novella.",
+        "hint_five": "They were the child of a leader.",
+        "final_hint": "This character passed as a kitten."
     },
 	{
         "id": "45",
@@ -406,12 +406,12 @@
     },
 	{
         "id": "46",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character did not belong to any clan.",
+        "hint_two": "They were described as having tortoiseshell fur.",
+        "hint_three": "They only appeared in two books.",
+        "hint_four": "This character was friends with a clan cat.",
+        "hint_five": "This character was killed by another cat.",
+        "final_hint": "They appeared in Dawn of the Clans."
     },
     {
         "id": "47",
