@@ -2,15 +2,15 @@
 
 // oops i shouldn't have released the game before all the hints were done :/
 const SCHEDULE = {
-  1: 29,   // Stonefur
-  2: 4,   // Dustpelt
-  3: 25,   // Snowfur
-  4: 81,   // Stemleaf
-  5: 12,   // Brambleclaw
-  6: 10,   // Ashfur
-  7: 24,   // Cinderheart
-  8: 8,   // Tigerclaw
-  9: 9,   // Tigerheart
+  1: 23,   // Stonefur
+  2: 3,   // Dustpelt
+  3: 20,   // Snowfur
+  4: 82,   // Stemleaf
+  5: 10,   // Brambleclaw
+  6: 8,   // Ashfur
+  7: 18,   // Cinderheart
+  8: 6,   // Tigerclaw
+  9: 7,   // Tigerheart
 };
 
 function dateFromNumber(n) {
@@ -73,6 +73,5 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }, 30000);
 
-  // redraw when coming back with the Back button, so new marks show
   window.addEventListener("pageshow", () => renderArchive(grid));
 });
