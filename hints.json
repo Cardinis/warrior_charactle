@@ -165,8 +165,8 @@
         "id": "19",
         "hint_one": "This character is a protagonist.",
         "hint_two": "They started training as a medicine cat apprentice",
-        "hint_three": "",
-        "hint_four": "",
+        "hint_three": "This character left the clans.",
+        "hint_four": "Their warrior name was chosen by a warrior.",
         "hint_five": "They have orange and black fur.",
         "final_hint": "They are described as having a split face."
     },
@@ -301,18 +301,18 @@
         "hint_one": "This character appeared in a super edition.",
         "hint_two": "This character is littermates with a villain.",
         "hint_three": "They give a leader a life.",
-        "hint_four": "",
+        "hint_four": "They never took a mate.",
         "hint_five": "This character is killed in a novella.",
-        "final_hint": ""
+        "final_hint": "This character has a distinctive red tail."
     },
 	{
         "id": "35",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character appeared from Power of Three until Omen of the Stars.",
+        "hint_two": "They first appear as a warrior.",
+        "hint_three": "This character was killed by a protagonist.",
+        "hint_four": "This character has died twice.",
+        "hint_five": "They are described as having brown fur.",
+        "final_hint": "They trained in the Dark Forest."
     },
 	{
         "id": "36",
@@ -352,30 +352,30 @@
     },
 	{
         "id": "40",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character is described as having silver, tabby fur.",
+        "hint_two": "Their child is a protagonist.",
+        "hint_three": "This character gave lives to two different leaders.",
+        "hint_four": "They were mates with an antagonist.",
+        "hint_five": "This character left their clan.",
+        "final_hint": "This character was killed alongside two of their children."
     },
 	{
         "id": "41",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character appeared in Dawn of the Clans.",
+        "hint_two": "They are described as having black fur.",
+        "hint_three": "This character lived in both Shadowclan and Windclan.",
+        "hint_four": "This character fell ill in The Blazing Star.",
+        "hint_five": "This character had three children.",
+        "final_hint": "This character was mates with a protagonist's brother."
     },
 	{
         "id": "42",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character appeared in Dawn of the Clans.",
+        "hint_two": "They were a member of the ancient tribe.",
+        "hint_three": "This character never took a mate.",
+        "hint_four": "They are described as having gray and white fur.",
+        "hint_five": "This character chose to join Riverclan.",
+        "final_hint": "This character is remembered as being the first tunneler of Windclan."
     },
 	{
         "id": "43",
@@ -388,12 +388,12 @@
     },
 	{
         "id": "44",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character appeared in a super edition.",
+        "hint_two": "This character was a member of Thunderclan.",
+        "hint_three": "They were described as having white and gray fur.",
+        "hint_four": "This character also appeared in a novella.",
+        "hint_five": "They were the child of a leader.",
+        "final_hint": "This character passed as a kitten."
     },
 	{
         "id": "45",
@@ -406,12 +406,12 @@
     },
 	{
         "id": "46",
-        "hint_one": "",
-        "hint_two": "",
-        "hint_three": "",
-        "hint_four": "",
-        "hint_five": "",
-        "final_hint": ""
+        "hint_one": "This character did not belong to any clan.",
+        "hint_two": "They were described as having tortoiseshell fur.",
+        "hint_three": "They only appeared in two books.",
+        "hint_four": "This character was friends with a clan cat.",
+        "hint_five": "This character was killed by another cat.",
+        "final_hint": "They appeared in Dawn of the Clans."
     },
     {
         "id": "47",

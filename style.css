@@ -690,3 +690,54 @@ h1{
     gap: 0.3rem; 
   } 
 }
+
+.archive-grid{
+  display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+.archive-tile{
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--clue-bg);
+  color: var(--clue-text);
+  border: 1px solid var(--clue-border);
+  border-radius: 12px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.archive-tile:hover{
+  background-color: var(--color-primary);
+  color: var(--color-header);
+}
+
+.archive-tile .win{ color: #53a879; }
+.archive-tile .loss{ color: #c43b3b; }
+
+.day-nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0 0.5rem;
+  box-sizing: border-box;
+  color: var(--color-base);
+  font-weight: 600;
+}
+
+.day-arrow{
+  width: 2.5rem;
+  text-align: center;
+  font-size: 1.5rem;
+  color: var(--color-base);
+  text-decoration: none;
+}

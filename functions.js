@@ -238,6 +238,7 @@ document.addEventListener("DOMContentLoaded", () => {
       setMessage(`Incorrect! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "lose");
     }
     
+    try { localStorage.setItem(`charactle-result-${PUZZLE}`, won ? "win" : "loss"); } catch (e) {}
     shareResults(won);
   }
 
