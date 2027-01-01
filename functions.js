@@ -307,8 +307,8 @@ document.addEventListener("DOMContentLoaded", () => {
       ? `You won in ${count} ${count === 1 ? "guess" : "guesses"}!`
       : "Out of guesses!";
 
-    const textWin = `Charactle #${PUZZLE}\n I got today's warrior charactle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/ !`;
-    const textLose = `Charactle #${PUZZLE}\n I didn't get today's warrior charactle :( \n${squares}\n Play at https://cardinis.neocities.org/ !`;
+    const textWin = `Warriodle #${PUZZLE}\n I got today's warriordle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/ !`;
+    const textLose = `Warriordle #${PUZZLE}\n I didn't get today's warriordle :( \n${squares}\n Play at https://cardinis.neocities.org/ !`;
     const text = won ? textWin : textLose;
 
     const dialog = document.createElement("dialog");
