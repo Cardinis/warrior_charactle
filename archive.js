@@ -1,7 +1,7 @@
 // START DATE = 2026-12-21
 
 // oops i shouldn't have released the game before all the hints were done :/
-const SCHEDULE = {
+const ARCHIVE_SCHEDULE = {
   1: 23,   // Stonefur
   2: 3,   // Dustpelt
   3: 20,   // Snowfur
@@ -32,7 +32,7 @@ function formatDate(d) {
 }
 
 function scheduledId(n) {
-  return n < numberFromDate() ? SCHEDULE[n] : undefined;
+  return n < numberFromDate() ? ARCHIVE_SCHEDULE[n] : undefined;
 }
 
 function saveKey(type, n) {

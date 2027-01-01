@@ -171,12 +171,12 @@ document.addEventListener("DOMContentLoaded", () => {
         setMessage("No hints available yet.", "error");
         return;
       }
-      const index = Math.floor(Mulberry32(dailyString()) * playableCharacters.length);
 
-      const chosen = scheduledId(PUZZLE);
-      hintSet = chosen === undefined
-        ? playableCharacters[index]
-        : playableCharacters.find(h => String(h.id) === String(chosen));
+      const chosen = SCHEDULE[PUZZLE];
+      hintSet = chosen !== undefined
+        ? playableCharacters.find(h => String(h.id) === String(chosen))
+        : playableCharacters[Math.floor(Mulberry32(dailyString()) * playableCharacters.length)];
+
       if (!hintSet) {
         setMessage(`Character ${chosen} is missing hints.`, "error");
         return;

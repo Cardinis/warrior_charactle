@@ -680,17 +680,6 @@ h1{
   margin: 0.5rem 0 0;
 }
 
-@media screen and (max-width: 380px){
-  .guess { 
-    min-height: 2rem; 
-    font-size: 0.82rem; 
-  }
-  
-  .guess-box { 
-    padding: 0.5rem; 
-    gap: 0.3rem; 
-  } 
-}
 .archive-grid{
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));  
@@ -701,7 +690,7 @@ h1{
 }
 
 .archive-tile{
-  aspect-ratio: 1.5;  
+  aspect-ratio: 1.8;  
   min-width: 0;
   padding: 0.25rem;
   display: flex;
@@ -768,4 +757,41 @@ h1{
 .back-button:hover{
   background-color: var(--color-primary-hover);
   color: var(--color-header);
+}
+
+@media screen and (max-width: 768px) {
+  .guess-box .archive-grid{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-self: stretch; 
+    width: auto;
+    height: auto;
+    gap: 0.4rem;
+    padding: 0.25rem;
+  }
+
+  .guess-box .archive-tile{
+    display: flex;
+    aspect-ratio: auto;
+    min-width: 0;
+    min-height: 5.5rem;
+    padding: 0.4rem 0.2rem;
+    font-size: 0.95rem;
+  }
+
+  .guess-box .archive-tile small{
+    font-size: 0.7rem;
+  }
+}
+
+@media screen and (max-width: 380px){
+  .guess { 
+    min-height: 2rem; 
+    font-size: 0.82rem; 
+  }
+  
+  .guess-box { 
+    padding: 0.5rem; 
+    gap: 0.3rem; 
+  } 
 }
