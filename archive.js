@@ -14,6 +14,18 @@ const ARCHIVE_SCHEDULE = {
   10: 5, // bluestar
   11: 25, // acorn
   12: 84, // bristlefrost
+  13: 34, // rosetail
+  14: 36,
+  15: 27,
+  16: 81,
+  17: 12,
+  18: 17,
+  19: 22,
+  20: 85,
+  21: 64,
+  22: 40,
+  23: 11,
+  24: 16,
 };
 
 function dateFromNumber(n) {
@@ -72,7 +84,7 @@ function addDayArrows(box) {
 
   // back button, below the guess box
   box.closest(".layout").insertAdjacentHTML("afterend",
-    '<a class="back-button" href="archive.html">Go back to archive</a>');
+    '<a class="back-button" href="archive.html">Return to archive</a>');
 }
 
 document.addEventListener("DOMContentLoaded", () => {
