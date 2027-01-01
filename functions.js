@@ -1,3 +1,18 @@
+const SCHEDULE = {
+  13: 34,
+  14: 36,
+  15: 27,
+  16: 81,
+  17: 12,
+  18: 17,
+  19: 22,
+  20: 85,
+  21: 64,
+  22: 40,
+  23: 11,
+  24: 16,
+};
+
 document.addEventListener("DOMContentLoaded", () => {
   const characters = JSON.parse(document.getElementById("characters").textContent);
   
