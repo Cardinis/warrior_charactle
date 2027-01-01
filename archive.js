@@ -11,6 +11,9 @@ const SCHEDULE = {
   7: 18,   // Cinderheart
   8: 6,   // Tigerclaw
   9: 7,   // Tigerheart
+  10: 5, // bluestar
+  11: 25, // acorn
+  12: 84, // bristlefrost
 };
 
 function dateFromNumber(n) {
