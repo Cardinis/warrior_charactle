@@ -1,17 +1,3 @@
-const SCHEDULE = {
-  13: 34,
-  14: 36,
-  15: 27,
-  16: 81,
-  17: 12,
-  18: 17,
-  19: 22,
-  20: 85,
-  21: 64,
-  22: 40,
-  23: 11,
-  24: 16,
-};
 
 document.addEventListener("DOMContentLoaded", () => {
   const characters = JSON.parse(document.getElementById("characters").textContent);
@@ -31,6 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const TODAY = numberFromDate();
   const requested = Number(new URLSearchParams(location.search).get("day"));
   const PUZZLE = Number.isInteger(requested) && requested >= 1 && requested <= TODAY ? requested : TODAY;
+  const IS_ARCHIVE = PUZZLE < TODAY;
   const STORAGE_KEY = saveKey("state", PUZZLE);
 
   let dailyCharacter = null;
@@ -254,14 +241,17 @@ document.addEventListener("DOMContentLoaded", () => {
     
     for (let i = 0; i < MAX_GUESSES; i++) showHint(i);
     
-    if (won) {
-      setMessage(`Correct! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "win");
-    } else {
-      setMessage(`Incorrect! The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`, "lose");
-    }
+    setMessage(`${won ? "Correct" : "Incorrect"}! ${endText()}`, won ? "win" : "lose");
     
     try { localStorage.setItem(saveKey("result", PUZZLE), won ? "win" : "loss"); } catch (e) {}
     shareResults(won);
+  }
+
+  function endText() {
+    const followUp = IS_ARCHIVE
+      ? "Try another puzzle from the archive!"
+      : "Come back tomorrow for a new character!";
+    return `The answer was ${dailyCharacter.name}. ${followUp}`;
   }
 
   function loadState() {
@@ -304,10 +294,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const count = guesses.length;
 
       const headline = won
-      ? `You won in ${count} ${count === 1 ? "guess" : "guesses"}!`
+      ? `Correct! You won in ${count} ${count === 1 ? "guess" : "guesses"}!`
       : "Out of guesses!";
 
-    const textWin = `Warriodle #${PUZZLE}\n I got today's warriordle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/ !`;
+    const textWin = `Warriordle #${PUZZLE}\n I got today's warriordle in ${count} ${count === 1 ? "guess" : "guesses"}!\n${squares}\n Play at https://cardinis.neocities.org/ !`;
     const textLose = `Warriordle #${PUZZLE}\n I didn't get today's warriordle :( \n${squares}\n Play at https://cardinis.neocities.org/ !`;
     const text = won ? textWin : textLose;
 
@@ -318,15 +308,21 @@ document.addEventListener("DOMContentLoaded", () => {
       <button type="button" class="results-close" aria-label="Close">&times;</button>
       <h3 id="results-title"></h3>
       <p class="results-answer"></p>
+      <p class="archive-squares"></p>
       <p class="share-preview"></p>
       <button type="button" class="share-copy">Share</button>
       <p class="results-status" role="status"></p>`;
 
     dialog.querySelector("h3").textContent = headline;
-    dialog.querySelector(".results-answer").textContent =
-      `The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`;
-    dialog.querySelector(".share-preview").textContent = text;
-
+    if(IS_ARCHIVE){    
+      dialog.querySelector(".results-answer").textContent = `The answer was ${dailyCharacter.name}.`;
+      dialog.querySelector(".archive-squares").textContent = `${squares}`;
+    }
+    else{
+      dialog.querySelector(".results-answer").textContent =
+        `The answer was ${dailyCharacter.name}. Come back tomorrow for a new character!`;
+    }
+  
     const status = dialog.querySelector(".results-status");
 
 
@@ -340,6 +336,10 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
 
+    if (IS_ARCHIVE) {
+      dialog.querySelectorAll(".share-preview, .share-copy, .results-status").forEach(el => el.remove());
+    }
+    
     document.body.appendChild(dialog);
     dialog.showModal();
   }
